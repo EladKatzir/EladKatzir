@@ -4,6 +4,25 @@ Full-stack developer and UI/UX designer. I build offline-first web apps and inte
 
 **Stack:** ASP.NET Core, C#, Node.js, React, Next.js, Python, browser extensions
 
+## About me
+
+I enjoy both engineering and software: building things that move, sense and work in the real world, and the code behind them.
+
+**Hardware I've built**
+- A Raspberry Pi robot that tracks a target and follows it
+- A phone-controlled arm that flips a light switch
+- A drone, assembled from a kit
+
+**Leadership**
+In my military service I led a team, became the professional lead of a desk, and mentored more than a hundred people.
+
+**Software**
+I build with AI coding tools, directing the design and the work. One result is ShiftManager, a shift scheduling system that team leads in my organization are trialling.
+
+I finish my service in March 2027 and I'm open to engineering, programming and AI engineering roles and projects.
+
+📫 katzirelad24@gmail.com
+
 ## Projects
 
 | Project | What it is |
